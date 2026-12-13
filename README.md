@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://shaxriyor-sattarov.vercel.app"><img src="assets/hero.svg" alt="Shaxriyor Sattarov, Flutter and full-stack developer" width="100%"></a>
+  <a href="https://shaxriyor-sattarov.vercel.app"><img src="assets/hero-synthwave.svg" alt="Shaxriyor Sattarov, Flutter and full-stack developer" width="100%"></a>
 </p>
 
 <p align="center">
