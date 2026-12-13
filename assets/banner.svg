@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Shaxriyor Sattarov, Flutter and full-stack developer">
+  <defs>
+    <radialGradient id="a"><stop offset="0" stop-color="#5E5CE6"/><stop offset="1" stop-color="#5E5CE6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b"><stop offset="0" stop-color="#BF5AF2"/><stop offset="1" stop-color="#BF5AF2" stop-opacity="0"/></radialGradient>
+    <radialGradient id="c"><stop offset="0" stop-color="#0A84FF"/><stop offset="1" stop-color="#0A84FF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#64D2FF"/><stop offset=".4" stop-color="#BF5AF2"/><stop offset=".72" stop-color="#FF375F"/><stop offset="1" stop-color="#FF9F0A"/></linearGradient>
+    <clipPath id="r"><rect width="1200" height="320" rx="32"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .a { animation: a 16s ease-in-out infinite alternate; }
+    .b { animation: b 19s ease-in-out infinite alternate; }
+    .c { animation: c 22s ease-in-out infinite alternate; }
+    @keyframes a { to { transform: translate(220px, 70px); } }
+    @keyframes b { to { transform: translate(-200px, 90px); } }
+    @keyframes c { to { transform: translate(-140px, -80px); } }
+    @media (prefers-reduced-motion: reduce) { .a, .b, .c { animation: none; } }
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="320" fill="#07060f"/>
+    <circle class="a" cx="120" cy="10" r="330" fill="url(#a)" opacity=".55"/>
+    <circle class="b" cx="1100" cy="40" r="300" fill="url(#b)" opacity=".45"/>
+    <circle class="c" cx="660" cy="360" r="300" fill="url(#c)" opacity=".5"/>
+    <text x="600" y="148" text-anchor="middle" font-size="76" font-weight="800" letter-spacing="-2.5" fill="#f5f5f7">Shaxriyor Sattarov</text>
+    <text x="600" y="205" text-anchor="middle" font-size="30" font-weight="600" fill="url(#t)">Flutter and full-stack developer</text>
+    <text x="600" y="252" text-anchor="middle" font-size="20" fill="#ebebf5" opacity=".62">Mobile apps, web platforms and the backends behind them · Uzbekistan</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="31.5" fill="none" stroke="#fff" stroke-opacity=".14"/>
+</svg>
