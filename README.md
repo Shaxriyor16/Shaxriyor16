@@ -1,29 +1,41 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Shaxriyor Sattarov, Flutter and full-stack developer" width="100%">
+  <a href="https://shaxriyor-sattarov.vercel.app"><img src="assets/hero.svg" alt="Shaxriyor Sattarov, Flutter and full-stack developer" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://shaxriyor-sattarov.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://t.me/m24_shaxa">Telegram</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/shaxriyor.coder">Instagram</a> &nbsp;·&nbsp;
-  <a href="mailto:sattarovshaxriyor19@gmail.com">Email</a>
+  <a href="https://shaxriyor-sattarov.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="196"></a>
+  <a href="https://t.me/m24_shaxa"><img src="assets/btn-telegram.svg" alt="Telegram" width="196"></a>
+  <a href="https://instagram.com/shaxriyor.coder"><img src="assets/btn-instagram.svg" alt="Instagram" width="196"></a>
+  <a href="mailto:sattarovshaxriyor19@gmail.com"><img src="assets/btn-email.svg" alt="Email" width="196"></a>
 </p>
 
-I build products end to end: the Flutter or web client, the backend, the admin panel and the release.
+<p align="center">
+  <img src="assets/tech.svg" alt="Flutter, Dart, React, TypeScript, Python, Django, Node.js, PostgreSQL, Firebase, Docker" width="100%">
+</p>
 
-## Live projects
+<h2 align="center">Live projects</h2>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**PullUp Arena**](https://pullup-arena.web.app) | Counts pull-ups with on-device pose detection and pits players against each other | Flutter, ML Kit, Firebase |
-| [**AbiturPro**](https://abiturpro.vercel.app) | Online preparation for Uzbekistan's national certificate exams | JavaScript, Node.js |
-| [**Tajvid Yo'li**](https://tajvid-yoli.vercel.app) | Step-by-step Quran tajweed lessons with an admin panel · [source](https://github.com/Shaxriyor16/tajvid-yoli) | Flutter, Firebase |
-| [**Buxoriylar School**](https://www.buxoriylarmaktabi.uz) | Official website of a private school in Chirchiq | JavaScript, Three.js, Node.js |
-| [**Brand Print**](https://brandprint.uz) | Turns a PDF into a printed book, ordered online | JavaScript, Express, PostgreSQL |
+<p align="center">
+  <a href="https://pullup-arena.web.app"><img src="assets/card-pullup.svg" alt="PullUp Arena: Counts every pull-up with on-device pose detection. Ranked duels and records." width="410"></a>
+  <a href="https://abiturpro.vercel.app"><img src="assets/card-abiturpro.svg" alt="AbiturPro: Preparation for Uzbekistan's national certificate exams: 7 subjects, full solutions." width="410"></a>
+</p>
+<p align="center">
+  <a href="https://tajvid-yoli.vercel.app"><img src="assets/card-tajvid.svg" alt="Tajvid Yo'li: Step-by-step Quran tajweed lessons with AI pronunciation checks and an admin panel." width="410"></a>
+  <a href="https://www.buxoriylarmaktabi.uz"><img src="assets/card-buxoriylar.svg" alt="Buxoriylar: Official site of a private school in Chirchiq: 3D scene, two languages, admissions." width="410"></a>
+</p>
+<p align="center">
+  <a href="https://brandprint.uz"><img src="assets/card-brandprint.svg" alt="Brand Print: Turns a PDF into a printed book: upload, order and manage it all online." width="410"></a>
+  <a href="https://redirector-pearl.vercel.app"><img src="assets/card-tdm.svg" alt="TDM Tournament: Official links and sign-up page for a PUBG Mobile tournament community." width="410"></a>
+</p>
 
-## Toolbox
+<p align="center">
+  <sub>Open source: <a href="https://github.com/Shaxriyor16/tajvid-yoli">Tajvid Yo'li</a></sub>
+</p>
 
-**Mobile** &nbsp; Flutter · Dart · Riverpod · BLoC · go_router<br>
-**Backend** &nbsp; Python · Django REST · FastAPI · Node.js · Express<br>
-**Data and cloud** &nbsp; PostgreSQL · SQLite · Firebase · Supabase · Vercel<br>
-**Web** &nbsp; HTML · CSS · JavaScript · TypeScript · React
+<p align="center">
+  <img src="assets/building.svg" alt="Currently building: Yordam+, ASRA, Invest Studio, Store POS, Ehakcathon, RAVON" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://t.me/m24_shaxa"><img src="assets/footer.svg" alt="Let's build something together" width="100%"></a>
+</p>
